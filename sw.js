@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toolkit-v2';
+const CACHE_NAME = 'toolkit-v3';
 
 self.addEventListener('install', e => {
   e.waitUntil(
@@ -6,6 +6,12 @@ self.addEventListener('install', e => {
       cache.addAll([
         '/',
         '/index.html',
+        '/cloud/',
+        '/cloud/styles.css',
+        '/cloud/app.js',
+        '/cloud/data.js',
+        '/cloud/links.js',
+        '/cloud/render.js',
         '/css/style.css',
         '/js/main.js',
         '/js/tools_data.js',
