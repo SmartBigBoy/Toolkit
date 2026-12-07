@@ -104,6 +104,31 @@ img, svg { max-width: 100%; }
   height: var(--nav-h);
 }
 
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  padding: 6px 0;
+  color: var(--muted);
+  font-size: 11.5px;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.back-home:hover {
+  color: var(--ink);
+  border-bottom-color: var(--rule-strong);
+}
+.back-home:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.back-arrow {
+  font-family: var(--font-num);
+  font-size: 13px;
+  line-height: 1;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -1098,6 +1123,7 @@ html[data-theme="dark"] .final-cta { border-color: var(--rule); }
 
 @media (max-width: 760px) {
   .nav-links { display: none; }
+  .nav-inner { gap: 12px; }
   .cats-wrap::after { display: block; }
   .shell { padding: 0 22px; }
   .offers { grid-template-columns: 1fr; }
@@ -1151,6 +1177,7 @@ html[data-theme="dark"] .final-cta { border-color: var(--rule); }
   .btn { padding: 10px 14px; }
   .nav-actions .btn-sm { padding: 7px 9px; }
   .brand-name { font-size: 13px; }
+  .back-text { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
