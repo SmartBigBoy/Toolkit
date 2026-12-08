@@ -879,7 +879,7 @@
     </div>
     <p>产品、价格与活动以腾讯云官网为准。</p>
     <p>部分链接为合作链接，购买价格与官网一致。本站非腾讯云官方网站。</p>
-    <p class="foot-meta"><span id="foot-count">共 46 类</span> · 更新于 2026-12-02 · <a href="#top">回到顶部</a></p>
+    <p class="foot-meta"><span id="foot-count">共 46 类</span> · 更新于 2026-12-02 · <span id="visit-stat">本页访问 <span id="visit-count">--</span> 次</span> · <a href="#top">回到顶部</a></p>
   </div>
 </footer>
 
@@ -899,5 +899,24 @@ var _hmt = _hmt || [];
 })();
 </script>
 
+<script>
+(function () {
+  var el = document.getElementById('visit-count');
+  var box = document.getElementById('visit-stat');
+  if (!el) return;
+  fetch('https://abacus.jasoncameron.dev/hit/toolkit-skin/cloud-visits')
+    .then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    })
+    .then(function (d) {
+      if (typeof d.value !== 'number') throw new Error('bad payload');
+      el.textContent = d.value.toLocaleString('zh-CN');
+    })
+    .catch(function () {
+      if (box) box.style.display = 'none';
+    });
+})();
+</script>
 </body>
 </html>

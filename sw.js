@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toolkit-v4';
+const CACHE_NAME = 'toolkit-v5';
 
 self.addEventListener('install', e => {
   e.waitUntil(
